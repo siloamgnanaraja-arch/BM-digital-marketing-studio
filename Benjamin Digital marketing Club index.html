@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Benjamin Digital Marketing Club helps businesses grow online through digital marketing, social media marketing, SEO, advertising and creative solutions.">
+
+    <title>Benjamin Digital Marketing Club</title>
+
+
+    <style>
+
+        /* =========================
+           BASIC RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #080808;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+
+        a {
+            text-decoration: none;
+        }
+
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(8, 8, 8, 0.95);
+            border-bottom: 1px solid #252525;
+        }
+
+
+        nav {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+
+        .logo {
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+
+        .logo span {
+            color: #ff1744;
+        }
+
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+
+
+        .nav-links a {
+            color: #ffffff;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+
+        .nav-links a:hover {
+            color: #ff1744;
+        }
+
+
+        .menu-btn {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+
+            padding: 120px 20px 80px;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(255, 23, 68, 0.20),
+                    transparent 55%
+                );
+        }
+
+
+        .hero-content {
+            max-width: 900px;
+            margin: auto;
+        }
+
+
+        .small-title {
+            color: #ff1744;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+
+
+        .hero h1 {
+            font-size: clamp(42px, 8vw, 82px);
+            line-height: 1.05;
+            margin-bottom: 25px;
+        }
+
+
+        .hero h1 span {
+            color: #ff1744;
+        }
+
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            color: #bbbbbb;
+            font-size: 18px;
+        }
+
+
+        .buttons {
+            margin-top: 35px;
+        }
+
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            margin: 5px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+
+        .btn-primary {
+            background: #ff1744;
+            color: white;
+        }
+
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 23, 68, 0.3);
+        }
+
+
+        .btn-outline {
+            border: 1px solid #555;
+            color: white;
+        }
+
+
+        .btn-outline:hover {
+            border-color: #ff1744;
+            color: #ff1744;
+        }
+
+
+        /* =========================
+           SECTIONS
+        ========================= */
+
+        section {
+            padding: 90px 0;
+        }
+
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+
+        .section-heading small {
+            color: #ff1744;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+
+        .section-heading h2 {
+            font-size: 42px;
+            margin: 10px 0;
+        }
+
+
+        .section-heading p {
+            color: #999999;
+        }
+
+
+        /* =========================
+           SERVICES
+        ========================= */
+
+        #services {
+            background: #0d0d0d;
+        }
+
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+
+        .service-card {
+            background: #151515;
+            border: 1px solid #252525;
+            border-radius: 15px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            border-color: #ff1744;
+        }
+
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: 18px;
+        }
+
+
+        .service-card h3 {
+            margin-bottom: 10px;
+            font-size: 21px;
+        }
+
+
+        .service-card p {
+            color: #999999;
+        }
+
+
+        /* =========================
+           ABOUT
+        ========================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+
+        .about-text small {
+            color: #ff1744;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+
+        .about-text h2 {
+            font-size: 42px;
+            margin: 15px 0 20px;
+        }
+
+
+        .about-text h2 span {
+            color: #ff1744;
+        }
+
+
+        .about-text p {
+            color: #aaaaaa;
+            margin-bottom: 15px;
+        }
+
+
+        .about-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+
+        .stat-box {
+            background: #121212;
+            border: 1px solid #252525;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+        }
+
+
+        .stat-box h3 {
+            color: #ff1744;
+            font-size: 35px;
+        }
+
+
+        .stat-box p {
+            color: #999999;
+        }
+
+
+        /* =========================
+           WHY CHOOSE US
+        ========================= */
+
+        #why-us {
+            background: #0d0d0d;
+        }
+
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+
+        .why-card {
+            text-align: center;
+            padding: 35px 25px;
+            background: #151515;
+            border-radius: 15px;
+            border: 1px solid #252525;
+        }
+
+
+        .why-card h3 {
+            margin: 15px 0 10px;
+        }
+
+
+        .why-card p {
+            color: #999999;
+        }
+
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .cta {
+            text-align: center;
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(255, 23, 68, 0.18),
+                    transparent 60%
+                );
+        }
+
+
+        .cta h2 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+
+        .cta p {
+            color: #999999;
+            margin-bottom: 25px;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        #contact {
+            background: #0d0d0d;
+        }
+
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+
+        .contact-info h2 {
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+
+        .contact-info > p {
+            color: #999999;
+            margin-bottom: 20px;
+        }
+
+
+        .contact-detail {
+            margin: 18px 0;
+        }
+
+
+        .contact-detail strong {
+            display: block;
+            color: #ff1744;
+            margin-bottom: 3px;
+        }
+
+
+        .contact-detail a {
+            color: #ffffff;
+        }
+
+
+        .contact-form {
+            background: #151515;
+            border: 1px solid #252525;
+            border-radius: 15px;
+            padding: 30px;
+        }
+
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 15px;
+
+            background: #090909;
+            color: white;
+
+            border: 1px solid #333;
+            border-radius: 8px;
+
+            font-size: 15px;
+        }
+
+
+        .contact-form textarea {
+            height: 140px;
+            resize: vertical;
+        }
+
+
+        .contact-form button {
+            width: 100%;
+            padding: 15px;
+
+            background: #ff1744;
+            color: white;
+
+            border: none;
+            border-radius: 8px;
+
+            font-size: 16px;
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 1px solid #222;
+            color: #777777;
+        }
+
+
+        footer span {
+            color: #ff1744;
+        }
+
+
+        /* =========================
+           WHATSAPP
+        ========================= */
+
+        .whatsapp {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+
+            width: 60px;
+            height: 60px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #25D366;
+            color: white;
+
+            border-radius: 50%;
+
+            font-size: 28px;
+
+            z-index: 999;
+
+            box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            .menu-btn {
+                display: block;
+            }
+
+
+            .nav-links {
+                position: absolute;
+                top: 75px;
+                left: 0;
+
+                width: 100%;
+
+                display: none;
+                flex-direction: column;
+
+                padding: 20px;
+
+                background: #0b0b0b;
+
+                text-align: center;
+            }
+
+
+            .nav-links.active {
+                display: flex;
+            }
+
+
+            .services-grid,
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .about-text h2,
+            .contact-info h2 {
+                font-size: 35px;
+            }
+
+
+            .cta h2 {
+                font-size: 35px;
+            }
+
+
+            .hero h1 {
+                font-size: 48px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVIGATION
+    ========================= -->
+
+    <header>
+
+        <div class="container">
+
+            <nav>
+
+                <div class="logo">
+                    BENJAMIN <span>DIGITAL</span>
+                </div>
+
+
+                <div class="menu-btn"
+                     onclick="toggleMenu()">
+
+                    ☰
+
+                </div>
+
+
+                <ul class="nav-links" id="navLinks">
+
+                    <li>
+                        <a href="#home"
+                           onclick="closeMenu()">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#services"
+                           onclick="closeMenu()">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#about"
+                           onclick="closeMenu()">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#why-us"
+                           onclick="closeMenu()">
+                            Why Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact"
+                           onclick="closeMenu()">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HOME
+    ========================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="small-title">
+                DIGITAL MARKETING AGENCY
+            </div>
+
+
+            <h1>
+                Grow Your Brand.
+                <span>Grow Your Business.</span>
+            </h1>
+
+
+            <p>
+
+                Benjamin Digital Marketing Club
+                helps businesses build a strong
+                online presence through creative,
+                strategic and result-focused
+                digital marketing solutions.
+
+            </p>
+
+
+            <div class="buttons">
+
+                <a href="#contact"
+                   class="btn btn-primary">
+
+                    Get Started
+
+                </a>
+
+
+                <a href="#services"
+                   class="btn btn-outline">
+
+                    Explore Services
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SERVICES
+    ========================= -->
+
+    <section id="services">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <small>
+                    WHAT WE DO
+                </small>
+
+                <h2>
+                    Our Digital Marketing Services
+                </h2>
+
+                <p>
+                    Everything your business needs
+                    to grow online.
+                </p>
+
+            </div>
+
+
+            <div class="services-grid">
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        📱
+                    </div>
+
+                    <h3>
+                        Social Media Marketing
+                    </h3>
+
+                    <p>
+                        Build your brand presence on
+                        Instagram, Facebook and other
+                        social media platforms.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🎯
+                    </div>
+
+                    <h3>
+                        Digital Advertising
+                    </h3>
+
+                    <p>
+                        Reach the right audience with
+                        targeted online advertising
+                        campaigns.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🔍
+                    </div>
+
+                    <h3>
+                        SEO
+                    </h3>
+
+                    <p>
+                        Improve your search visibility
+                        and attract more organic
+                        visitors to your business.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🎨
+                    </div>
+
+                    <h3>
+                        Graphic Design
+                    </h3>
+
+                    <p>
+                        Create attractive posters,
+                        social media creatives and
+                        professional brand designs.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🎬
+                    </div>
+
+                    <h3>
+                        Content Creation
+                    </h3>
+
+                    <p>
+                        Create engaging content that
+                        connects your brand with your
+                        target audience.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🌐
+                    </div>
+
+                    <h3>
+                        Website Solutions
+                    </h3>
+
+                    <p>
+                        Build modern, responsive and
+                        professional websites for
+                        your business.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT
+    ========================= -->
+
+    <section id="about">
+
+        <div class="container">
+
+            <div class="about-grid">
+
+
+                <div class="about-text">
+
+                    <small>
+                        ABOUT US
+                    </small>
+
+                    <h2>
+                        We Help Brands
+                        <span>Grow Online.</span>
+                    </h2>
+
+
+                    <p>
+
+                        Benjamin Digital Marketing Club
+                        is focused on helping businesses
+                        establish a powerful digital
+                        presence.
+
+                    </p>
+
+
+                    <p>
+
+                        From social media and advertising
+                        to SEO, content and website
+                        solutions, we bring creative ideas
+                        and digital strategies together
+                        to help your business reach more
+                        people.
+
+                    </p>
+
+
+                    <a href="#contact"
+                       class="btn btn-primary">
+
+                        Work With Us
+
+                    </a>
+
+                </div>
+
+
+                <div class="about-box">
+
+
+                    <div class="stat-box">
+
+                        <h3>
+                            360°
+                        </h3>
+
+                        <p>
+                            Digital Solutions
+                        </p>
+
+                    </div>
+
+
+                    <div class="stat-box">
+
+                        <h3>
+                            24/7
+                        </h3>
+
+                        <p>
+                            Online Presence
+                        </p>
+
+                    </div>
+
+
+                    <div class="stat-box">
+
+                        <h3>
+                            100%
+                        </h3>
+
+                        <p>
+                            Creative Focus
+                        </p>
+
+                    </div>
+
+
+                    <div class="stat-box">
+
+                        <h3>
+                            ∞
+                        </h3>
+
+                        <p>
+                            Growth Potential
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         WHY CHOOSE US
+    ========================= -->
+
+    <section id="why-us">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <small>
+                    WHY CHOOSE US
+                </small>
+
+                <h2>
+                    Why Benjamin Digital?
+                </h2>
+
+                <p>
+                    We focus on helping your brand
+                    move forward.
+                </p>
+
+            </div>
+
+
+            <div class="why-grid">
+
+
+                <div class="why-card">
+
+                    <div class="service-icon">
+                        💡
+                    </div>
+
+                    <h3>
+                        Creative Ideas
+                    </h3>
+
+                    <p>
+                        Fresh ideas and creative
+                        strategies designed for your
+                        brand.
+                    </p>
+
+                </div>
+
+
+                <div class="why-card">
+
+                    <div class="service-icon">
+                        📊
+                    </div>
+
+                    <h3>
+                        Growth Focused
+                    </h3>
+
+                    <p>
+                        Our marketing approach is
+                        focused on helping your business
+                        grow online.
+                    </p>
+
+                </div>
+
+
+                <div class="why-card">
+
+                    <div class="service-icon">
+                        🤝
+                    </div>
+
+                    <h3>
+                        Client Focused
+                    </h3>
+
+                    <p>
+                        We work closely with you to
+                        understand your business and
+                        goals.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CTA
+    ========================= -->
+
+    <section class="cta">
+
+        <div class="container">
+
+            <h2>
+                Ready To Grow Your Business?
+            </h2>
+
+            <p>
+                Let's build your digital presence
+                together.
+            </p>
+
+
+            <a href="#contact"
+               class="btn btn-primary">
+
+                Start Your Project
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================= -->
+
+    <section id="contact">
+
+        <div class="container">
+
+            <div class="contact-grid">
+
+
+                <div class="contact-info">
+
+                    <small class="small-title">
+                        GET IN TOUCH
+                    </small>
+
+
+                    <h2>
+                        Let's Talk About
+                        Your Business.
+                    </h2>
+
+
+                    <p>
+
+                        Have a project or business idea?
+                        Contact Benjamin Digital Marketing
+                        Club and let's discuss how we can
+                        help you grow online.
+
+                    </p>
+
+
+                    <div class="contact-detail">
+
+                        <strong>
+                            📧 Email
+                        </strong>
+
+                        <a href="mailto:siloamgnanaraja@gmail.com">
+
+                            siloamgnanaraja@gmail.com
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <strong>
+                            📞 Phone
+                        </strong>
+
+                        <a href="tel:+918610740895">
+
+                            +91 8610740895
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <strong>
+                            📍 Location
+                        </strong>
+
+                        India
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+
+                <form class="contact-form"
+                      id="contactForm">
+
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Your Name"
+                        required>
+
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Your Email"
+                        required>
+
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Your Phone Number"
+                        required>
+
+
+                    <textarea
+                        id="message"
+                        placeholder="Tell us about your project..."
+                        required></textarea>
+
+
+                    <button type="submit">
+
+                        Send Enquiry on WhatsApp
+
+                    </button>
+
+
+                </form>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <p>
+
+            © <span id="year"></span>
+
+            Benjamin Digital Marketing Club
+
+            | All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+
+    <!-- =========================
+         WHATSAPP BUTTON
+    ========================= -->
+
+    <a
+        class="whatsapp"
+        href="https://wa.me/918610740895"
+        target="_blank"
+        aria-label="Contact us on WhatsApp">
+
+        💬
+
+    </a>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        /* Mobile Menu */
+
+        function toggleMenu() {
+
+            document
+                .getElementById("navLinks")
+                .classList
+                .toggle("active");
+
+        }
+
+
+        function closeMenu() {
+
+            document
+                .getElementById("navLinks")
+                .classList
+                .remove("active");
+
+        }
+
+
+        /* Current Year */
+
+        document
+            .getElementById("year")
+            .textContent =
+            new Date().getFullYear();
+
+
+        /* WhatsApp Contact Form */
+
+        document
+            .getElementById("contactForm")
+            .addEventListener(
+                "submit",
+                function(event) {
+
+                    event.preventDefault();
+
+
+                    const name =
+                        document
+                        .getElementById("name")
+                        .value;
+
+                    const email =
+                        document
+                        .getElementById("email")
+                        .value;
+
+                    const phone =
+                        document
+                        .getElementById("phone")
+                        .value;
+
+                    const message =
+                        document
+                        .getElementById("message")
+                        .value;
+
+
+                    const whatsappNumber =
+                        "918610740895";
+
+
+                    const whatsappMessage =
+
+                        "Hello Benjamin Digital Marketing Club!" +
+                        "\n\n" +
+
+                        "Name: " + name +
+                        "\n" +
+
+                        "Email: " + email +
+                        "\n" +
+
+                        "Phone: " + phone +
+                        "\n\n" +
+
+                        "Project Details: " +
+                        message;
+
+
+                    const whatsappURL =
+
+                        "https://wa.me/" +
+                        whatsappNumber +
+                        "?text=" +
+                        encodeURIComponent(
+                            whatsappMessage
+                        );
+
+
+                    window.open(
+                        whatsappURL,
+                        "_blank"
+                    );
+
+                });
+
+    </script>
+
+
+</body>
+</html>
